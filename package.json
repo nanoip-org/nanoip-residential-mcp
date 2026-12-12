@@ -1,6 +1,7 @@
 {
   "name": "@nanoip/residential-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.nanoip-org/nanoip-residential-mcp",
   "description": "Official Model Context Protocol (MCP) server for NanoIP Dynamic Residential Proxies — residential web fetching, multi-geo comparison, geo search, BGP exit verification, 1,390-ASN carrier directory, native IP auditing, and proxy cost comparison.",
   "license": "MIT",
   "author": "NanoIP <support@nanoip.net>",
@@ -37,7 +38,7 @@
     }
   },
   "bin": {
-    "nanoip-residential-mcp": "./dist/cli.js"
+    "nanoip-residential-mcp": "dist/cli.js"
   },
   "files": [
     "dist",

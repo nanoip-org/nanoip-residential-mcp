@@ -23,7 +23,7 @@ import { buildGeoSearchUrl, parseBingResults, parseDuckDuckGoResults, type Searc
 import { isPrivateOrReservedIp } from './ssrf.js';
 
 export const SERVER_NAME = 'nanoip-residential-mcp';
-export const SERVER_VERSION = '0.1.0';
+export const SERVER_VERSION = '0.1.1';
 
 function jsonToolResponse(data: unknown, isError = false) {
   return {
