@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node >= 18.18](https://img.shields.io/badge/node-%3E%3D18.18.0-brightgreen.svg)](https://nodejs.org)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Stdio%20Server-purple.svg)](https://modelcontextprotocol.io)
+[![MCP Badge](https://lobehub.com/badge/mcp/nanoip-org-nanoip-residential-mcp)](https://lobehub.com/mcp/nanoip-org-nanoip-residential-mcp)
 
 <a href="https://glama.ai/mcp/servers/nanoip-org/nanoip-residential-mcp">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/nanoip-org/nanoip-residential-mcp/badge" alt="@nanoip/residential-mcp MCP server" />
