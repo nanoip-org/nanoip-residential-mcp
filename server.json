@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.nanoip/residential-mcp",
+  "description": "Official MCP server for NanoIP Dynamic Residential Proxies: residential web fetching, multi-geo comparison, geo search, BGP exit verification, 1,390-ASN carrier directory, native IP auditing, and cost comparison.",
+  "repository": {
+    "url": "https://github.com/nanoip-org/nanoip-residential-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@nanoip/residential-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NANOIP_PROXY",
+          "description": "Optional single extracted NanoIP dynamic residential route (gateway.nanoip.net:1111:user:pass or http/socks5h URL). Leave unset to use the 3 zero-auth L0 tools.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "NANOIP_PROXIES",
+          "description": "Optional multi-route map/list of extracted NanoIP dynamic residential routes (JSON object/array or alias=route lines).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "NANOIP_PROXY_FILE",
+          "description": "Optional local path to a hot-reloaded file containing extracted NanoIP dynamic residential routes.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "NANOIP_DEFAULT_PROTOCOL",
+          "description": "Optional default transport protocol: 'socks5' (default, SOCKS5H remote DNS) or 'http'.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

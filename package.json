@@ -1,0 +1,73 @@
+{
+  "name": "@nanoip/residential-mcp",
+  "version": "0.1.0",
+  "description": "Official Model Context Protocol (MCP) server for NanoIP Dynamic Residential Proxies — residential web fetching, multi-geo comparison, geo search, BGP exit verification, 1,390-ASN carrier directory, native IP auditing, and proxy cost comparison.",
+  "license": "MIT",
+  "author": "NanoIP <support@nanoip.net>",
+  "homepage": "https://www.nanoip.net/tools/residential-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nanoip-org/nanoip-residential-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nanoip-org/nanoip-residential-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "nanoip",
+    "residential-proxy",
+    "dynamic-residential-proxy",
+    "asn-targeting",
+    "socks5",
+    "http-proxy",
+    "web-fetch",
+    "geo-search",
+    "bgp",
+    "ai-agent"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "nanoip-residential-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "sync:data": "node scripts/sync-catalog.mjs",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "cheerio": "^1.0.0",
+    "https-proxy-agent": "^7.0.6",
+    "socks-proxy-agent": "^8.0.5",
+    "turndown": "^7.2.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/turndown": "^5.0.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
