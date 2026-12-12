@@ -1,17 +1,28 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "net.nanoip/residential-mcp",
-  "description": "Official MCP server for NanoIP Dynamic Residential Proxies: residential web fetching, multi-geo comparison, geo search, BGP exit verification, 1,390-ASN carrier directory, native IP auditing, and cost comparison.",
+  "name": "io.github.nanoip-org/nanoip-residential-mcp",
+  "title": "NanoIP Residential MCP",
+  "description": "Residential proxy MCP: web fetch, multi-geo compare, geo search, BGP audit & 1,390 carrier ASNs.",
+  "websiteUrl": "https://www.nanoip.net/tools/residential-mcp",
+  "icons": [
+    {
+      "src": "https://www.nanoip.net/logo-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/nanoip-org/nanoip-residential-mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@nanoip/residential-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
+      "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
       },

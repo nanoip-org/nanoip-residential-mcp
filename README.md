@@ -1,8 +1,13 @@
 # @nanoip/residential-mcp
 
+[![npm version](https://img.shields.io/npm/v/@nanoip/residential-mcp.svg)](https://www.npmjs.com/package/@nanoip/residential-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node >= 18.18](https://img.shields.io/badge/node-%3E%3D18.18.0-brightgreen.svg)](https://nodejs.org)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Stdio%20Server-purple.svg)](https://modelcontextprotocol.io)
+
+<a href="https://glama.ai/mcp/servers/nanoip-org/nanoip-residential-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/nanoip-org/nanoip-residential-mcp/badge" alt="@nanoip/residential-mcp MCP server" />
+</a>
 
 Official **Model Context Protocol (MCP)** server for **[NanoIP Dynamic Residential Proxies](https://www.nanoip.net/products/residential)** ([Interactive Setup & Docs](https://www.nanoip.net/tools/residential-mcp)).
 
@@ -170,6 +175,15 @@ AI agents can then select routes naturally using `route: "us-att"`, `country: "U
 - *"Verify my configured US AT&T route on both HTTP and SOCKS5H and confirm the exit BGP ASN matches AS7018."*
 - *"Fetch `https://example.com` through my `us-att` and `uk-bt` routes side-by-side and compare the localized pricing."*
 - *"Audit public IP `104.5.234.98` using the 4-layer Native IP checker."*
+
+---
+
+## Try & Inspect on Glama
+
+View the official [NanoIP Residential MCP listing on Glama](https://glama.ai/mcp/servers/nanoip-org/nanoip-residential-mcp) before installing locally to:
+
+- browse the server's 8 tools, environment schema, and quality/maintenance scores
+- test the zero-auth L0 tools online using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
